@@ -7,7 +7,7 @@ type Props = {
 
 const AboutMe = ( {setSelectedPage} : Props) => {
   return (
-    <section id="omnie" className="w-full bg-primary-100 py-40">
+    <section id="omnie" className="w-full bg-primary-100 py-30">
       <motion.div className="mx-auto w-5/6"
         initial="hidden"
         whileInView="visible"
@@ -22,11 +22,14 @@ const AboutMe = ( {setSelectedPage} : Props) => {
           <h2 className="sm:text-3xl md:text-5xl font-bold">Twoja kondycja, 
             <span className="text-rose-700">Twój rytm.</span>
           </h2>
-          <p className="my-5">
-            Odkryj siłę, zdrowie i pewność siebie dzięki naszym spersonalizowanym programom fitness.
-            Niezależnie od Twojego poziomu zaawansowania, nasi doświadczeni trenerzy pomogą Ci 
-            osiągnąć cele i przekształcić życie. Dołącz do naszej społeczności już dziś i zacznij swoją podróż ku lepszemu ja!
-          </p>
+          <p className="my-2">
+            Hej. Nazywam sie Anita. Jestem certyfikowanym trenerem personalnym, który wierzy w to, że prawdziwa forma zaczyna się w głowie.
+            <br></br>
+            <br></br>
+            Trening to dla mnie coś więcej niż tylko ćwiczenia — to proces budowania dyscypliny, pewności siebie i kontroli nad własnym ciałem.
+            Specjalizuję się w treningu siłowym oraz kalistenice, ucząc, jak świadomie pracować z własnym ciałem, krok po kroku, bez skrótów i 
+            fałszywych obietnic. Doskonale rozumiem drogę od podstaw, błędy, frustrację i momenty zwątpienia — ale też satysfakcję, która przychodzi z każdym małym postępem.
+         </p>
         </div>
       </motion.div>
     </section>

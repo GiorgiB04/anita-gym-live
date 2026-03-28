@@ -37,8 +37,8 @@ const Home = ({ setSelectedPage }: Props) => {
                             Silniejszy. Zdrowszy. Ty.
                         </h1>
                     </div>
-                    <p className="mt-8">Przekształć swoje ciało i umysł dzięki naszym profesjonalnie 
-                        przygotowanym programom fitness i poradom żywieniowym.</p>
+                    <p className="mt-8">Przekształć swoje ciało i umysł dzięki moim profesjonalnie przygotowanym programom 
+                        fitness i poradom żywieniowym.</p>
                 </motion.div>
                 {/* ATIONS */}
                 <motion.div 

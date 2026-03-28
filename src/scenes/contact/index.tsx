@@ -36,12 +36,11 @@ const Contact = ( {setSelectedPage }: Props) => {
         onViewportEnter={() => setSelectedPage(SelectedPage.Kontakt)}
         >   
         <div className="md:w-3/5 items-center justify-center md:mx-auto">
-            <h2 className="sm:text-3xl md:text-5xl font-bold">Skontaktuj się z nami
+            <h2 className="sm:text-3xl md:text-5xl font-bold">Skontaktuj się ze mną
                 <span className="text-rose-700"> Już dziś!</span>
             </h2>
             <p className="my-5">
-                Masz pytania dotyczące naszych programów fitness lub chcesz dowiedzieć się więcej o tym, jak możemy Ci pomóc osiągnąć Twoje cele zdrowotne? 
-                Nie wahaj się z nami skontaktować! Jesteśmy tutaj, aby Ci pomóc na każdym kroku Twojej fitnessowej podróży.
+            Zrób pierwszy krok. Napisz. Resztę wypracujemy razem.
             </p>
         </div>
       </motion.div>
@@ -61,7 +60,7 @@ const Contact = ( {setSelectedPage }: Props) => {
             <form
               target="_blank"
               onSubmit={onSubmit}
-              action="https://formsubmit.co/"
+              action="https://formsubmit.co/aniciorrr@gmail.com"
               method="POST"
             >
               <input

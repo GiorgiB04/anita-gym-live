@@ -22,12 +22,14 @@ const programs = ( {setSelectedPage} : Props) => {
         onViewportEnter={() => setSelectedPage(SelectedPage.Zajęcia)}
         >   
         <div className="md:w-3/5 items-center justify-center md:mx-auto">
-            <h2 className="sm:text-3xl md:text-5xl font-bold">Odkryj nasze
-                <span className="text-rose-700"> Programy Fitness</span>
+            <h2 className="sm:text-3xl md:text-5xl font-bold">Poznaj Moje
+                <span className="text-rose-700"> Programy Treningowe</span>
             </h2>
             <p className="my-5">
-                Przekształć swoje ciało i umysł dzięki naszym profesjonalnie przygotowanym 
-                programom fitness i poradom żywieniowym.
+               W pracy z podopiecznymi stawiam na konsekwencję, technikę i indywidualne podejście. 
+               Nie obiecuję szybkich efektów w tydzień — pomagam zbudować trwałe nawyki, które zostają
+                na lata. Niezależnie od tego, czy Twoim celem jest siła, sprawność, lepsze samopoczucie 
+                czy budowanie pewności siebie — poprowadzę Cię w sposób bezpieczny, realny i dopasowany do twoich potrzeb.
             </p>
         </div>
       </motion.div>

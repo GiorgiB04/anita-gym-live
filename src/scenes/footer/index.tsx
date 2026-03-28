@@ -7,22 +7,34 @@ const Footer = () => {
         <div className="mt-16 basis-1/2 md:mt-0">
           <img alt="logo" src={Logo} />
           <p className="my-5">
-            Lorem vitae ut augue auctor faucibus eget eget ut libero. Elementum
-            purus et arcu massa dictum condimentum. Augue scelerisque iaculis
-            orci ut habitant laoreet. Iaculis tristique.
+            Przekształć swoje ciało i umysł dzięki moim profesjonalnie przygotowanym programom 
+            fitness i poradom żywieniowym.
           </p>
           <p>© GiorgiB.</p>
         </div>
         <div className="mt-16 basis-1/4 md:mt-0">
-          <h4 className="font-bold">Links</h4>
-          <p className="my-5">Massa orci senectus</p>
-          <p className="my-5">Et gravida id et etiam</p>
-          <p>Ullamcorper vivamus</p>
+          <h4 className="font-bold">Obserwuj mnie</h4>
+          <p className="my-5"></p>
+          <a 
+          href="https://www.instagram.com/https://www.instagram.com/aniciorrr_do_gory_nogami" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="hover:text-pink-500 transition-colors"
+        >
+          Instagram
+        </a>
         </div>
         <div className="mt-16 basis-1/4 md:mt-0">
-          <h4 className="font-bold">Contact Us</h4>
-          <p className="my-5">Tempus metus mattis risus volutpat egestas.</p>
-          <p>(333)425-6825</p>
+          <h4 className="font-bold">Kontakt</h4>
+          <p className="my-5"></p>
+          <p>
+            <a 
+            href="tel:+48513492525" 
+            className="hover:text-pink-500 transition-colors"
+            >
+              +48 513 492 525
+            </a>
+          </p>
         </div>
       </div>
     </footer>
